@@ -11,6 +11,7 @@ publiccode.yml
 Dockerfile
 .dockerignore
 docker-compose.yml
+osv-scanner.toml
 
 # Documentazione, immagini e materiale di esempio (README & co. inclusi)
 *.md
