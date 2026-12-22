@@ -9,6 +9,10 @@ progetto adotta il [versionamento semantico](https://semver.org/lang/it/).
 
 ### Sicurezza
 
+- Django 6.0.11: corregge 7 falle note della 6.0.10, di cui una critica.
+- `osv-scanner.toml`: eccezione temporanea (fino al 21/01/2027) per Pillow
+  CVE-2026-137940, senza versione corretta e in un modulo (`ImageMath`) che
+  l'app non usa.
 - Immagine Docker: `apt-get upgrade` nello stage finale, per avere le correzioni
   Debian prima che `python:3.14-slim` venga ricostruita (zlib1g CVE-2026-85091,
   che bloccava il rilascio su Trivy).

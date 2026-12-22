@@ -1,0 +1,11 @@
+# Eccezioni a osv-scanner (controllo delle librerie nella CI).
+# Ogni voce è motivata e ha una scadenza: dopo quella data il controllo torna
+# a fallire e la falla va rivalutata.
+
+[[IgnoredVulns]]
+# Pillow 13.0.0, CVE-2026-137940: divisione intera in ImageMath che manda in
+# crash il processo. Nessuna versione corretta su PyPI al 22/12/2026.
+# Togliere la voce appena esce una versione corretta e aggiornare poetry.lock.
+id = "GHSA-rr9w-vmjp-9cg9"
+ignoreUntil = 2027-01-21
+reason = "Pillow arriva da WeasyPrint; ImageMath non è usato né dall'app né dalle librerie installate. Nessuna correzione disponibile."
